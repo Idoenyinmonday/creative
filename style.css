@@ -1,0 +1,116 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+/* NAV */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  background:#111;
+  color:#fff;
+}
+
+header a{
+  color:#fff;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(#000,#444);
+  color:#fff;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+/* SECTIONS */
+section{
+  padding:60px 20px;
+  text-align:center;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  padding:20px;
+  background:#f4f4f4;
+  border-radius:10px;
+}
+
+/* TEAM */
+.team{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.member{
+  text-align:center;
+}
+
+.member img{
+  width:150px;
+  border-radius:50%;
+}
+
+/* LOGIN */
+.auth-body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#020617;
+}
+
+.auth-box{
+  background:#111;
+  padding:30px;
+  border-radius:10px;
+  color:#fff;
+  width:300px;
+}
+
+.auth-box input{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+}
+
+.auth-box button{
+  width:100%;
+  padding:10px;
+}
+
+/* FOOTER */
+footer{
+  padding:20px;
+  text-align:center;
+  background:#111;
+  color:#fff;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .hero h1{
+    font-size:2rem;
+  }
+}
