@@ -1,140 +1,347 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Creative Intelligence Shoot</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creative Intelligence Shoot</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-<!-- NAV -->
-<header>
-  <h2>CI Shoot</h2>
-  <a href="login.html">Login</a>
-  <a href="signup.html">Signup</a>
-</header>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+  <div class="logo">
+    CI Shoot
+  </div>
+
+  <!-- TOGGLE -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <!-- MENU -->
+  <ul class="nav-links" id="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact">Contact</a></li>
+
+    <li><a href="login.html" class="btn login-btn">Login</a></li>
+    <li><a href="signup.html" class="btn signup-btn">Sign Up</a></li>
+  </ul>
+
+</nav>
 
 <!-- HERO -->
 <section class="hero">
-  <h1>Creative Intelligence Shoot</h1>
-  <p>Where creativity meets innovation</p>
+
+  <div class="hero-content">
+    <h1>Creative Intelligence Shoot</h1>
+
+    <p>
+      We bring creativity, innovation and digital imagination together.
+      Building ideas that inspire the future.
+    </p>
+
+    <a href="signup.html">
+      <button>Get Started</button>
+    </a>
+  </div>
+
 </section>
 
 <!-- ABOUT -->
-<section>
+<section id="about" class="section">
+
   <h2>About Us</h2>
-  <p>We are a creative team focused on digital innovation, photography, and content creation.</p>
+
+  <p>
+    Creative Intelligence Shoot is a modern creative team focused on photography,
+    media production, branding, content creation and digital innovation.
+    Our mission is to inspire people through creativity and technology.
+  </p>
+
 </section>
 
 <!-- SERVICES -->
-<section>
+<section id="services" class="section dark">
+
   <h2>Our Services</h2>
+
   <div class="cards">
-    <div class="card">🎨 Design</div>
-    <div class="card">📸 Photography</div>
-    <div class="card">🎬 Content Creation</div>
+
+    <div class="card">
+      <i class="fa-solid fa-camera"></i>
+      <h3>Photography</h3>
+      <p>Professional creative shoots and edits.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-video"></i>
+      <h3>Video Production</h3>
+      <p>High quality video creation and editing.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-laptop-code"></i>
+      <h3>Web Design</h3>
+      <p>Modern responsive websites and branding.</p>
+    </div>
+
   </div>
+
 </section>
 
-<!-- TEAM SECTION -->
-<section>
-  <h2>Our Team</h2>
-  <div class="team">
+<!-- TEAM MEMBERS -->
+<section id="team" class="section">
 
+  <h2>Meet Our Team</h2>
+
+  <div class="team-container">
+
+    <!-- MEMBER -->
     <div class="member">
-      <img src="pics10.JPG">
-      <h3>CEO HIMSELF</h3>
-      <p>MODEL</p>
+      <img src="pics10.JPG" alt="">
+      <h3>Idorenyin</h3>
+      <p>Creative CEO</p>
     </div>
 
+    <!-- MEMBER -->
     <div class="member">
-      <img src="pics12.JPG">
-      <h3>ASST CEO</h3>
-      <p>MODEL</p>
+      <img src="pics12.JPG" alt="">
+      <h3>Alu Vera</h3>
+      <p>Asst CEO</p>
     </div>
 
+    <!-- MEMBER -->
     <div class="member">
-      <img src="pics1.JPG">
-      <h3>CEO MANAGEMENT</h3>
-      <p>MODEL</p>
+      <img src="pics1.JPG" alt="">
+      <h3>Jesam</h3>
+      <p>CEO Management</p>
     </div>
 
-        <div class="member">
-      <img src="pics2.JPG">
-      <h3>EXCEL</h3>
-      <p>MODEL</p>
-    </div>
-
-        <div class="member">
-      <img src="pics3.JPG">
-      <h3>ARIBIAH</h3>
-      <p>PHOTOGRAHER 1</p>
-    </div>
-
-        <div class="member">
-      <img src="pics4.JPG">
-      <h3>FAVOUR</h3>
-      <p>MODEL</p>
-    </div>
-
-        <div class="member">
-      <img src="pics5.JPG">
-      <h3>VICKY</h3>
-      <p>ADVISER</p>
-    </div>
-
-        <div class="member">
-      <img src="pics6.JPG">
-      <h3>WISE B</h3>
-      <p>CONTENT</p>
-    </div>
-
+    <!-- MEMBER
     <div class="member">
-      <img src="pics11.JPG">
-      <h3>ALLIYSON</h3>
-      <p>MODEL</p>
-    </div>
-
-
-        <div class="member">
-      <img src="pics8.JPG">
-      <h3>CHIOMA</h3>
-      <p>MODEL</p>
-    </div>
-
-        <div class="member">
-      <img src="pics9.JPG">
-      <h3>FAVOURABLE</h3>
-      <p>MODEL</p>
-    </div>
-
-        <div class="member">
-      <img src="pics13.JPG">
-      <h3>PEACE</h3>
-      <p>MODEL</p>
-    </div>
-
-        <div class="member">
-      <img src="pics15.JPG">
-      <h3>CISCO</h3>
-      <p>PHOTOGRAHER 2</p>
-    </div>
-
-       
+      <img src="https://via.placeholder.com/250" alt="">
+      <h3>Member Name</h3>
+      <p>Designer</p>
+    </div> -->
 
   </div>
+
+</section>
+
+<!-- GALLERY -->
+<!-- <section id="gallery" class="section dark">
+
+  <h2>Gallery</h2>
+
+  <div class="gallery">
+
+    <img src="https://via.placeholder.com/400">
+    <img src="https://via.placeholder.com/400">
+    <img src="https://via.placeholder.com/400">
+    <img src="https://via.placeholder.com/400">
+
+  </div>
+
+</section> -->
+
+<!-- MOTIVATION -->
+<section class="motivation">
+
+  <h2>Creativity Has No Limits</h2>
+
+  <p>
+    Every great vision begins with an idea.
+    We turn imagination into reality and inspire the world through innovation.
+  </p>
+
 </section>
 
 <!-- CONTACT -->
-<section>
-  <h2>Contact: 07074135173 OR 07045455727</h2>
-  <p>Email:idorenyinmfon2@gmail.com</p>
+<section id="contact" class="section">
+
+  <h2>Contact Us</h2>
+
+  <p>Email: idorenyinmfon2@email.com</p>
+
+  <div class="socials">
+
+    <a href="https://www.facebook.com/share/1EXDo874c4/?mibextid=wwXIfr"><i class="fab fa-facebook"></i></a>
+    <!-- <a href="#"><i class="fab fa-instagram"></i></a> -->
+    <a href="https://www.tiktok.com/@creativeintelligenshoots?_r=1&_t=ZS-96DkSDEdrXw"><i class="fab fa-tiktok"></i></a>
+    <!-- <a href="#"><i class="fab fa-twitter"></i></a> -->
+
+  </div>
+
+</section>
+<!-- =========================
+     TEAM MEMBERS SECTION
+========================= -->
+
+<section id="team" class="team-section">
+
+  <h1>Meet Our Creative Models</h1>
+
+  <p class="team-text">
+    Behind every creative vision is a team filled with passion,
+    innovation, imagination and dedication.
+    Meet the amazing people building Creative Intelligence Shoot.
+  </p>
+
+  <div class="team-container">
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pics11.JPG" alt="">
+      <h2>Alliyson</h2>
+      <span>Model</span>
+
+      <p>
+        Leads the vision and creativity of the team with innovation
+        and modern ideas.
+      </p>
+    </div>
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pics3.JPG" alt="">
+      <h2>Aribiah</h2>
+      <span>Photographer</span>
+
+      <p>
+        Captures powerful moments and transforms imagination into visuals.
+      </p>
+    </div>
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pics2.JPG" alt="">
+      <h2>Excel</h2>
+      <span>Model</span>
+
+      <p>
+        Creates cinematic edits and storytelling through modern editing.
+      </p>
+    </div>
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pics5.JPG" alt="">
+      <h2>Vicky</h2>
+      <span>Adviser</span>
+
+      <p>
+        Ctreativity.
+      </p>
+    </div>
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pics6.JPG" alt="">
+      <h2>Wise B</h2>
+      <span>Content</span>
+
+      <p>
+        Creative.
+      </p>
+    </div>
+
+    <!-- MEMBER -->
+    <div class="member-card">
+      <img src="pic17.jpeg" alt="">
+      <h2>Emma</h2>
+      <span>Model</span>
+
+      <p>
+        Produces engaging content that inspires and motivates audiences.
+      </p>
+    </div>
+
+     <div class="member-card">
+      <img src="pic16.jpeg" alt="">
+      <h2>Aquilla</h2>
+      <span>Model</span>
+
+      <p>
+        inspires.
+      </p>
+    </div>
+     <div class="member-card">
+      <img src="pics13.JPG" alt="">
+      <h2>peace</h2>
+      <span>Model</span>
+
+      <p>
+        motivates.
+      </p>
+    </div>
+     <div class="member-card">
+      <img src="pics9.JPG" alt="">
+      <h2>Favourable</h2>
+      <span>Model</span>
+
+      <p>
+        Builds Idea that inspires the future.
+      </p>
+    </div>
+     <div class="member-card">
+      <img src="pics8.JPG" alt="">
+      <h2>Choima</h2>
+      <span>Model</span>
+
+      <p>
+        Produce meaningful ideas.
+      </p>
+    </div>
+     <div class="member-card">
+      <img src="pics15.jpg" alt="">
+      <h2>Cisco</h2>
+      <span>Photographer</span>
+
+      <p>
+       Modern Creativity .
+      </p>
+    </div>
+     <div class="member-card">
+      <img src="pics4.JPG" alt="">
+      <h2>Favoour</h2>
+      <span>Model</span>
+
+      <p>
+        Vissions.
+      </p>
+    </div>
+     <!-- <div class="member-card">
+      <img src="pic17.jpeg" alt="">
+      <h2>Emma</h2>
+      <span>Model</span>
+
+      <p>
+        Produces engaging content that inspires and motivates audiences.
+      </p>
+    </div> -->
+
+  </div>
+
 </section>
 
+<!-- FOOTER -->
 <footer>
   <p>© 2026 Creative Intelligence Shoot</p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
